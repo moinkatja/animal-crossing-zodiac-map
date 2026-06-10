@@ -1,0 +1,35 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Raw data & assets (not redistributed — see data/raw/README.md)
+data/raw/*
+!data/raw/README.md
+
+# Villager portraits & dashboard image assets (local / Tableau shapes only)
+data/raw/images/
+images/
+
+# Tableau workbooks (publish via Tableau Public instead)
+*.twb
+*.twbx
+*.hyper
+*.tde
+
+# Large / local-only exports
+*.numbers
+data/processed/*.xlsx
